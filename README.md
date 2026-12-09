@@ -1,3 +1,5 @@
+<img width="589" height="327" alt="Dashboard-Image" src="https://github.com/user-attachments/assets/dcbda6ec-e9de-4022-8dba-18464fe6354b" />
+
 # Banking Credit Risk & Default Analytics
 
 **Tools:** PostgreSQL | SQL | Power BI | DAX  
